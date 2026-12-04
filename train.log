@@ -1,0 +1,31 @@
+loaded 34 s
+epoch 1/14 loss 1.1364 val_acc 0.8381 (684s)
+epoch 2/14 loss 0.6115 val_acc 0.9095 (710s)
+epoch 3/14 loss 0.5282 val_acc 0.9381 (713s)
+epoch 4/14 loss 0.4811 val_acc 0.9560 (686s)
+epoch 5/14 loss 0.4451 val_acc 0.9369 (709s)
+epoch 6/14 loss 0.4268 val_acc 0.9762 (697s)
+epoch 7/14 loss 0.4196 val_acc 0.9738 (700s)
+epoch 8/14 loss 0.4036 val_acc 0.9560 (686s)
+epoch 9/14 loss 0.3910 val_acc 0.9726 (669s)
+epoch 10/14 loss 0.3826 val_acc 0.9762 (690s)
+epoch 11/14 loss 0.3717 val_acc 0.9702 (686s)
+epoch 12/14 loss 0.3711 val_acc 0.9750 (675s)
+epoch 13/14 loss 0.3711 val_acc 0.9786 (676s)
+epoch 14/14 loss 0.3718 val_acc 0.9750 (670s)
+TEST accuracy 0.963125 
+ [[359  18  23   0]
+ [  3 392   2   3]
+ [  0   0 400   0]
+ [  1   9   0 390]] 
+               precision    recall  f1-score   support
+
+      Glioma     0.9890    0.8975    0.9410       400
+  Meningioma     0.9356    0.9800    0.9573       400
+    No Tumor     0.9412    1.0000    0.9697       400
+   Pituitary     0.9924    0.9750    0.9836       400
+
+    accuracy                         0.9631      1600
+   macro avg     0.9645    0.9631    0.9629      1600
+weighted avg     0.9645    0.9631    0.9629      1600
+
